@@ -1,0 +1,5 @@
+archive/
+*.pdf
+*.md
+!README.md
+src/fonts/
